@@ -1,0 +1,216 @@
+about:
+  description: "🧱 easy, fast, programmable and local-first microVM runtime and library"
+  license: Apache-2.0
+  homepage: https://docs.microsandbox.dev
+  head: 13d2a63
+  archived: false
+  latestVersion: "v0.8.3"
+  latestRelease: "v0.8.3"
+  latestPrerelease: ""
+  collectedAt: 2026-11-29T09:04:59Z
+timeline:
+  created: 2024-10-03
+  lastCommit: 2026-11-29
+  lastVersion: 2026-11-26
+  lastRelease: 2026-11-26
+  lastPrerelease: 
+popularity:
+  star: 9258
+  watcher: 26
+  fork: 537
+  release: 81
+  contributor: 80
+  pullRequest: 1676
+  issue: 480
+language:
+  Rust: 23528431
+  Python: 1817259
+  Go: 1384338
+  TypeScript: 969934
+  JavaScript: 181950
+  Ruby: 124338
+  PowerShell: 110769
+  Shell: 104443
+  C: 86823
+  Just: 14134
+  C#: 1862
+  Dockerfile: 602
+totalBytes: 28324883
+recent:
+  last30d:
+    since: 2026-10-30
+    release: 8
+    mergedPR: 90
+    openPR: 49
+    closedIssue: 15
+    openIssue: 44
+    commit: 77
+  last60d:
+    since: 2026-09-30
+    release: 15
+    mergedPR: 244
+    openPR: 66
+    closedIssue: 58
+    openIssue: 76
+    commit: 184
+  last90d:
+    since: 2026-08-31
+    release: 22
+    mergedPR: 394
+    openPR: 74
+    closedIssue: 87
+    openIssue: 93
+    commit: 315
+  last180d:
+    since: 2026-06-02
+    release: 43
+    mergedPR: 839
+    openPR: 83
+    closedIssue: 169
+    openIssue: 109
+    commit: 793
+  last360d:
+    since: 2025-12-04
+    release: 70
+    mergedPR: 1190
+    openPR: 85
+    closedIssue: 276
+    openIssue: 121
+    commit: 1072
+  last720d:
+    since: 2024-12-09
+    release: 80
+    mergedPR: 1349
+    openPR: 85
+    closedIssue: 348
+    openIssue: 124
+    commit: 1387
+total:
+  release: 81
+  mergedPR: 1412
+  openPR: 85
+  closedIssue: 356
+  openIssue: 124
+  commit: 1442
+---
+path: /home/runner/.x-repo/github.com/superradcompany/microsandbox
+collectedAt: 2026-11-29T09:06:06Z
+loc:
+  Rust:
+    code: 535441
+    comments: 24292
+    blanks: 51144
+    files: 1310
+  Python:
+    code: 34657
+    comments: 1163
+    blanks: 4729
+    files: 252
+  Json:
+    code: 31300
+    comments: 0
+    blanks: 0
+    files: 84
+  Go:
+    code: 30841
+    comments: 4961
+    blanks: 3200
+    files: 161
+  TypeScript:
+    code: 21231
+    comments: 4102
+    blanks: 2292
+    files: 200
+  JavaScript:
+    code: 4169
+    comments: 137
+    blanks: 154
+    files: 41
+  Ruby:
+    code: 2283
+    comments: 177
+    blanks: 323
+    files: 30
+  Sh:
+    code: 2242
+    comments: 263
+    blanks: 262
+    files: 22
+  PowerShell:
+    code: 2240
+    comments: 137
+    blanks: 182
+    files: 14
+  Toml:
+    code: 1678
+    comments: 182
+    blanks: 186
+    files: 51
+  CHeader:
+    code: 996
+    comments: 384
+    blanks: 205
+    files: 2
+  Svg:
+    code: 682
+    comments: 16
+    blanks: 79
+    files: 29
+  Css:
+    code: 668
+    comments: 92
+    blanks: 115
+    files: 1
+  C:
+    code: 187
+    comments: 14
+    blanks: 10
+    files: 2
+  Rakefile:
+    code: 167
+    comments: 72
+    blanks: 28
+    files: 1
+  Yaml:
+    code: 124
+    comments: 6
+    blanks: 0
+    files: 6
+  Sql:
+    code: 58
+    comments: 10
+    blanks: 1
+    files: 3
+  CSharp:
+    code: 35
+    comments: 4
+    blanks: 1
+    files: 1
+  Dockerfile:
+    code: 13
+    comments: 0
+    blanks: 5
+    files: 1
+  Autoconf:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4072
+    blanks: 2000
+    files: 46
+  Text:
+    code: 0
+    comments: 567
+    blanks: 0
+    files: 1
+total:
+  code: 670293
+  comments: 70314
+  blanks: 67530
+  files: 2259
+---
+
+---
