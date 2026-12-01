@@ -14,13 +14,13 @@ x install microsandbox
 
 ## 代码洞察
 
-合计: **671,550** 行代码（覆盖前 5 种语言、共 **2011** 个文件）。
+合计: **677,309** 行代码（覆盖前 5 种语言、共 **2020** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 537,553 | 24,406 | 51,287 | 1312 |
-| Python | 34,835 | 1,167 | 4,747 | 254 |
-| Json | 31,300 | 0 | 0 | 84 |
+| Rust | 543,057 | 24,558 | 51,804 | 1319 |
+| Python | 35,136 | 1,180 | 4,792 | 256 |
+| Json | 31,220 | 0 | 0 | 84 |
 | Go | 30,841 | 4,961 | 3,200 | 161 |
 | TypeScript | 21,231 | 4,102 | 2,292 | 200 |
 
@@ -32,76 +32,76 @@ x install microsandbox
 
 ## 发布
 
-- **最新版本**: `v0.8.3` (2026-11-26)
-- **最近提交**: 2026-11-30
+- **最新版本**: `v0.8.4` (2026-11-30)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 43 个
 
 ## 流行度
 
-- **Star**: 9,272 · **Fork**: 538 · **开放 issue**: 486 · **贡献者**: 84
+- **Star**: 9,285 · **Fork**: 541 · **开放 issue**: 490 · **贡献者**: 88
 
 ## 累计统计
 
-- **发布数**: 81 · **已合并 PR**: 1420 · **开放 PR**: 83 · **已关闭 issue**: 363 · **开放 issue**: 123 · **提交数**: 1450
+- **发布数**: 82 · **已合并 PR**: 1435 · **开放 PR**: 83 · **已关闭 issue**: 364 · **开放 issue**: 126 · **提交数**: 1462
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 8 | 94 | 47 | 20 | 43 | 85 |
-| last60d | 2026-10-01 | 14 | 238 | 64 | 65 | 74 | 192 |
-| 90d | 2026-09-01 | 22 | 391 | 72 | 93 | 91 | 323 |
-| last180d | 2026-06-03 | 43 | 841 | 81 | 175 | 108 | 801 |
-| 360d | 2025-12-05 | 70 | 1198 | 83 | 283 | 120 | 1080 |
-| last720d | 2024-12-10 | 80 | 1353 | 83 | 355 | 123 | 1389 |
+| 30d | 2026-11-01 | 8 | 104 | 48 | 19 | 46 | 97 |
+| last60d | 2026-10-02 | 14 | 237 | 62 | 60 | 76 | 204 |
+| 90d | 2026-09-02 | 23 | 399 | 72 | 93 | 94 | 335 |
+| last180d | 2026-06-04 | 44 | 844 | 81 | 173 | 111 | 813 |
+| 360d | 2025-12-06 | 71 | 1213 | 83 | 283 | 123 | 1092 |
+| last720d | 2024-12-11 | 80 | 1365 | 83 | 356 | 126 | 1396 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [agentd-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/agentd-aarch64) | 2.3 MiB | `other` |
-| [agentd-x86_64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/agentd-x86_64) | 2.7 MiB | `other` |
-| [checksums.sha256](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/checksums.sha256) | 4.1 KiB | `other` |
-| [install.ps1](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/install.ps1) | 18.1 KiB | `other` |
-| [install.sh](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/install.sh) | 20.9 KiB | `other` |
-| [libkrunfw-darwin-aarch64.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libkrunfw-darwin-aarch64.dylib) | 23.8 MiB | `native/darwin/arm64` |
-| [libkrunfw-linux-aarch64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libkrunfw-linux-aarch64.so) | 23.8 MiB | `native/linux/arm64` |
-| [libkrunfw-linux-x86_64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libkrunfw-linux-x86_64.so) | 20.6 MiB | `native/linux/x64` |
-| [libkrunfw-windows-aarch64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libkrunfw-windows-aarch64.dll) | 23.7 MiB | `native/win/arm64` |
-| [libkrunfw-windows-x86_64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libkrunfw-windows-x86_64.dll) | 20.7 MiB | `native/win/x64` |
-| [libmicrosandbox_go_ffi-darwin-arm64.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libmicrosandbox_go_ffi-darwin-arm64.dylib) | 32.1 MiB | `native/darwin/arm64` |
-| [libmicrosandbox_go_ffi-linux-amd64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libmicrosandbox_go_ffi-linux-amd64.so) | 43.5 MiB | `native/linux/x64` |
-| [libmicrosandbox_go_ffi-linux-arm64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libmicrosandbox_go_ffi-linux-arm64.so) | 35.8 MiB | `native/linux/arm64` |
-| [libmicrosandbox_go_ffi-windows-amd64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libmicrosandbox_go_ffi-windows-amd64.dll) | 38.2 MiB | `native/win/x64` |
-| [libmicrosandbox_go_ffi-windows-arm64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/libmicrosandbox_go_ffi-windows-arm64.dll) | 32.4 MiB | `native/win/arm64` |
-| [manifest.json](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/manifest.json) | 14.6 KiB | `other` |
-| [microsandbox-darwin-aarch64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-darwin-aarch64.tar.gz) | 34.0 MiB | `native/darwin/arm64` |
-| [microsandbox-go-local-aarch64-apple-darwin.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-local-aarch64-apple-darwin.dylib) | 30.7 MiB | `native/darwin/arm64` |
-| [microsandbox-go-local-aarch64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-local-aarch64-pc-windows-msvc.dll) | 30.8 MiB | `native/win/arm64` |
-| [microsandbox-go-local-aarch64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-local-aarch64-unknown-linux-gnu.so) | 33.7 MiB | `native/linux/arm64/glibc` |
-| [microsandbox-go-local-x86_64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-local-x86_64-pc-windows-msvc.dll) | 36.3 MiB | `native/win/x64` |
-| [microsandbox-go-local-x86_64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-local-x86_64-unknown-linux-gnu.so) | 41.0 MiB | `native/linux/x64/glibc` |
-| [microsandbox-go-remote-aarch64-apple-darwin.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-remote-aarch64-apple-darwin.dylib) | 12.5 MiB | `native/darwin/arm64` |
-| [microsandbox-go-remote-aarch64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-remote-aarch64-pc-windows-msvc.dll) | 12.3 MiB | `native/win/arm64` |
-| [microsandbox-go-remote-aarch64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-remote-aarch64-unknown-linux-gnu.so) | 13.5 MiB | `native/linux/arm64/glibc` |
-| [microsandbox-go-remote-x86_64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-remote-x86_64-pc-windows-msvc.dll) | 14.5 MiB | `native/win/x64` |
-| [microsandbox-go-remote-x86_64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-go-remote-x86_64-unknown-linux-gnu.so) | 16.8 MiB | `native/linux/x64/glibc` |
-| [microsandbox-linux-aarch64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-linux-aarch64.tar.gz) | 35.6 MiB | `native/linux/arm64` |
-| [microsandbox-linux-x86_64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-linux-x86_64.tar.gz) | 33.2 MiB | `native/linux/x64` |
-| [microsandbox-windows-aarch64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-windows-aarch64.tar.gz) | 34.1 MiB | `native/win/arm64` |
-| [microsandbox-windows-aarch64.zip](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-windows-aarch64.zip) | 34.1 MiB | `native/win/arm64` |
-| [microsandbox-windows-x86_64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-windows-x86_64.tar.gz) | 31.5 MiB | `native/win/x64` |
-| [microsandbox-windows-x86_64.zip](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/microsandbox-windows-x86_64.zip) | 31.5 MiB | `native/win/x64` |
-| [msb-darwin-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-darwin-aarch64) | 45.3 MiB | `native/darwin/arm64` |
-| [msb-linux-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-linux-aarch64) | 49.8 MiB | `native/linux/arm64` |
-| [msb-linux-x86_64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-linux-x86_64) | 60.9 MiB | `native/linux/x64` |
-| [msb-metrics-darwin-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-metrics-darwin-aarch64) | 6.7 MiB | `native/darwin/arm64` |
-| [msb-metrics-linux-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-metrics-linux-aarch64) | 7.5 MiB | `native/linux/arm64` |
-| [msb-metrics-linux-x86_64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-metrics-linux-x86_64) | 8.3 MiB | `native/linux/x64` |
-| [msb-metrics-windows-aarch64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-metrics-windows-aarch64.exe) | 6.6 MiB | `native/win/arm64` |
-| [msb-metrics-windows-x86_64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-metrics-windows-x86_64.exe) | 7.4 MiB | `native/win/x64` |
-| [msb-windows-aarch64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-windows-aarch64.exe) | 45.8 MiB | `native/win/arm64` |
-| [msb-windows-x86_64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.3/msb-windows-x86_64.exe) | 54.4 MiB | `native/win/x64` |
+| [agentd-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/agentd-aarch64) | 2.3 MiB | `other` |
+| [agentd-x86_64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/agentd-x86_64) | 2.7 MiB | `other` |
+| [checksums.sha256](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/checksums.sha256) | 4.1 KiB | `other` |
+| [install.ps1](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/install.ps1) | 18.1 KiB | `other` |
+| [install.sh](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/install.sh) | 20.9 KiB | `other` |
+| [libkrunfw-darwin-aarch64.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libkrunfw-darwin-aarch64.dylib) | 23.8 MiB | `native/darwin/arm64` |
+| [libkrunfw-linux-aarch64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libkrunfw-linux-aarch64.so) | 23.8 MiB | `native/linux/arm64` |
+| [libkrunfw-linux-x86_64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libkrunfw-linux-x86_64.so) | 20.6 MiB | `native/linux/x64` |
+| [libkrunfw-windows-aarch64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libkrunfw-windows-aarch64.dll) | 23.7 MiB | `native/win/arm64` |
+| [libkrunfw-windows-x86_64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libkrunfw-windows-x86_64.dll) | 20.7 MiB | `native/win/x64` |
+| [libmicrosandbox_go_ffi-darwin-arm64.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libmicrosandbox_go_ffi-darwin-arm64.dylib) | 32.1 MiB | `native/darwin/arm64` |
+| [libmicrosandbox_go_ffi-linux-amd64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libmicrosandbox_go_ffi-linux-amd64.so) | 43.6 MiB | `native/linux/x64` |
+| [libmicrosandbox_go_ffi-linux-arm64.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libmicrosandbox_go_ffi-linux-arm64.so) | 35.8 MiB | `native/linux/arm64` |
+| [libmicrosandbox_go_ffi-windows-amd64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libmicrosandbox_go_ffi-windows-amd64.dll) | 38.3 MiB | `native/win/x64` |
+| [libmicrosandbox_go_ffi-windows-arm64.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/libmicrosandbox_go_ffi-windows-arm64.dll) | 32.5 MiB | `native/win/arm64` |
+| [manifest.json](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/manifest.json) | 14.6 KiB | `other` |
+| [microsandbox-darwin-aarch64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-darwin-aarch64.tar.gz) | 34.0 MiB | `native/darwin/arm64` |
+| [microsandbox-go-local-aarch64-apple-darwin.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-local-aarch64-apple-darwin.dylib) | 30.7 MiB | `native/darwin/arm64` |
+| [microsandbox-go-local-aarch64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-local-aarch64-pc-windows-msvc.dll) | 30.9 MiB | `native/win/arm64` |
+| [microsandbox-go-local-aarch64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-local-aarch64-unknown-linux-gnu.so) | 33.7 MiB | `native/linux/arm64/glibc` |
+| [microsandbox-go-local-x86_64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-local-x86_64-pc-windows-msvc.dll) | 36.3 MiB | `native/win/x64` |
+| [microsandbox-go-local-x86_64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-local-x86_64-unknown-linux-gnu.so) | 41.0 MiB | `native/linux/x64/glibc` |
+| [microsandbox-go-remote-aarch64-apple-darwin.dylib](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-remote-aarch64-apple-darwin.dylib) | 12.5 MiB | `native/darwin/arm64` |
+| [microsandbox-go-remote-aarch64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-remote-aarch64-pc-windows-msvc.dll) | 12.3 MiB | `native/win/arm64` |
+| [microsandbox-go-remote-aarch64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-remote-aarch64-unknown-linux-gnu.so) | 13.6 MiB | `native/linux/arm64/glibc` |
+| [microsandbox-go-remote-x86_64-pc-windows-msvc.dll](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-remote-x86_64-pc-windows-msvc.dll) | 14.5 MiB | `native/win/x64` |
+| [microsandbox-go-remote-x86_64-unknown-linux-gnu.so](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-go-remote-x86_64-unknown-linux-gnu.so) | 16.8 MiB | `native/linux/x64/glibc` |
+| [microsandbox-linux-aarch64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-linux-aarch64.tar.gz) | 35.7 MiB | `native/linux/arm64` |
+| [microsandbox-linux-x86_64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-linux-x86_64.tar.gz) | 33.2 MiB | `native/linux/x64` |
+| [microsandbox-windows-aarch64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-windows-aarch64.tar.gz) | 34.1 MiB | `native/win/arm64` |
+| [microsandbox-windows-aarch64.zip](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-windows-aarch64.zip) | 34.1 MiB | `native/win/arm64` |
+| [microsandbox-windows-x86_64.tar.gz](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-windows-x86_64.tar.gz) | 31.6 MiB | `native/win/x64` |
+| [microsandbox-windows-x86_64.zip](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/microsandbox-windows-x86_64.zip) | 31.6 MiB | `native/win/x64` |
+| [msb-darwin-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-darwin-aarch64) | 45.3 MiB | `native/darwin/arm64` |
+| [msb-linux-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-linux-aarch64) | 49.9 MiB | `native/linux/arm64` |
+| [msb-linux-x86_64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-linux-x86_64) | 60.9 MiB | `native/linux/x64` |
+| [msb-metrics-darwin-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-metrics-darwin-aarch64) | 6.7 MiB | `native/darwin/arm64` |
+| [msb-metrics-linux-aarch64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-metrics-linux-aarch64) | 7.5 MiB | `native/linux/arm64` |
+| [msb-metrics-linux-x86_64](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-metrics-linux-x86_64) | 8.3 MiB | `native/linux/x64` |
+| [msb-metrics-windows-aarch64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-metrics-windows-aarch64.exe) | 6.6 MiB | `native/win/arm64` |
+| [msb-metrics-windows-x86_64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-metrics-windows-x86_64.exe) | 7.4 MiB | `native/win/x64` |
+| [msb-windows-aarch64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-windows-aarch64.exe) | 45.9 MiB | `native/win/arm64` |
+| [msb-windows-x86_64.exe](https://github.com/superradcompany/microsandbox/releases/download/v0.8.4/msb-windows-x86_64.exe) | 54.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -112,4 +112,4 @@ microsandbox 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:52:20Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:11:48Z._
