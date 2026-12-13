@@ -38,22 +38,22 @@ Total: **716,082** lines of code across **2056** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,418 · **Forks**: 567 · **Open issues**: 509 · **Contributors**: 105
+- **Stars**: 9,427 · **Forks**: 568 · **Open issues**: 510 · **Contributors**: 105
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 1524 · **Open PRs**: 83 · **Closed issues**: 394 · **Open issues**: 115 · **Commits**: 1704
+- **Releases**: 85 · **Merged PRs**: 1524 · **Open PRs**: 89 · **Closed issues**: 394 · **Open issues**: 116 · **Commits**: 1704
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 9 | 159 | 46 | 28 | 38 | 180 |
-| last60d | 2026-10-13 | 15 | 271 | 63 | 69 | 62 | 280 |
-| 90d | 2026-09-13 | 24 | 450 | 70 | 115 | 78 | 478 |
-| last180d | 2026-06-15 | 44 | 885 | 81 | 194 | 99 | 935 |
-| 360d | 2025-12-17 | 74 | 1302 | 83 | 312 | 112 | 1246 |
-| last720d | 2024-12-22 | 82 | 1453 | 83 | 385 | 115 | 1632 |
+| 30d | 2026-11-13 | 8 | 158 | 51 | 27 | 34 | 152 |
+| last60d | 2026-10-14 | 15 | 268 | 67 | 68 | 62 | 257 |
+| 90d | 2026-09-14 | 24 | 445 | 75 | 114 | 79 | 438 |
+| last180d | 2026-06-16 | 44 | 881 | 87 | 194 | 100 | 908 |
+| 360d | 2025-12-18 | 74 | 1302 | 89 | 312 | 113 | 1246 |
+| last720d | 2024-12-23 | 82 | 1453 | 89 | 385 | 116 | 1632 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for microsandbox lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:09:06Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:32:13Z._
