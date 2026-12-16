@@ -14,11 +14,11 @@ x install microsandbox
 
 ## Code insight
 
-Total: **723,530** lines of code across **2074** files in the top 5 languages.
+Total: **723,679** lines of code across **2076** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 576,993 | 25,641 | 55,022 | 1358 |
+| Rust | 577,142 | 25,662 | 55,047 | 1360 |
 | Json | 37,760 | 0 | 0 | 90 |
 | Python | 36,636 | 1,197 | 4,953 | 258 |
 | Go | 33,677 | 5,141 | 3,430 | 168 |
@@ -38,22 +38,22 @@ Total: **723,530** lines of code across **2074** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 9,455 · **Forks**: 571 · **Open issues**: 516 · **Contributors**: 107
+- **Stars**: 9,464 · **Forks**: 571 · **Open issues**: 521 · **Contributors**: 107
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 1555 · **Open PRs**: 78 · **Closed issues**: 411 · **Open issues**: 105 · **Commits**: 1738
+- **Releases**: 85 · **Merged PRs**: 1556 · **Open PRs**: 82 · **Closed issues**: 411 · **Open issues**: 110 · **Commits**: 1739
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 8 | 186 | 40 | 38 | 24 | 182 |
-| last60d | 2026-10-16 | 15 | 288 | 56 | 79 | 51 | 287 |
-| 90d | 2026-09-16 | 24 | 459 | 63 | 130 | 68 | 468 |
-| last180d | 2026-06-18 | 44 | 903 | 76 | 211 | 89 | 938 |
-| 360d | 2025-12-20 | 74 | 1333 | 78 | 329 | 102 | 1276 |
-| last720d | 2024-12-25 | 82 | 1483 | 78 | 402 | 105 | 1666 |
+| 30d | 2026-11-16 | 8 | 185 | 44 | 37 | 28 | 183 |
+| last60d | 2026-10-17 | 15 | 288 | 60 | 78 | 56 | 288 |
+| 90d | 2026-09-17 | 23 | 450 | 67 | 128 | 73 | 469 |
+| last180d | 2026-06-19 | 44 | 900 | 80 | 210 | 94 | 939 |
+| 360d | 2025-12-21 | 74 | 1334 | 82 | 329 | 107 | 1277 |
+| last720d | 2024-12-26 | 82 | 1484 | 82 | 402 | 110 | 1667 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for microsandbox lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:49:07Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:02:17Z._
