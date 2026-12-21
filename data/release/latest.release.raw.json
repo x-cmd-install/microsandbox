@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2429424,
       "digest": "sha256:7d4d4163f30fd81a90f2d1520c6d6d03793a4424c43344654a89d12e011f6f1b",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-19T07:31:37Z",
       "updated_at": "2026-12-19T07:31:38Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/agentd-aarch64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2958312,
       "digest": "sha256:7835f28caffc7ec6cef95dba0f7503608c7705fe01cfed4e9621d3b59ecef1a5",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-19T07:31:37Z",
       "updated_at": "2026-12-19T07:31:38Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/agentd-x86_64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4164,
       "digest": "sha256:54b617e87ae85ecf47db9431d9e7b8cf7a133fac257b4cdf754b3867892681d6",
-      "download_count": 513,
+      "download_count": 1051,
       "created_at": "2026-12-19T07:31:37Z",
       "updated_at": "2026-12-19T07:31:37Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/checksums.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 18554,
       "digest": "sha256:6ecef2bcc3f550c8c15e4221762f686d476701907a1d0067e93338c00876db84",
-      "download_count": 18,
+      "download_count": 38,
       "created_at": "2026-12-19T07:31:37Z",
       "updated_at": "2026-12-19T07:31:37Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/install.ps1"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 23356,
       "digest": "sha256:9816da4b7c3d7ac04bccbeb23f12ae908621d2a4e9d15b8c6ab665b9f9f81b71",
-      "download_count": 662,
+      "download_count": 1453,
       "created_at": "2026-12-19T07:31:37Z",
       "updated_at": "2026-12-19T07:31:37Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/install.sh"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 24933536,
       "digest": "sha256:ffce321daf9a1d17c4d6fe6d54104ccce45815630ae6daa81e281050d8055da7",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-19T07:31:38Z",
       "updated_at": "2026-12-19T07:31:39Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/libkrunfw-darwin-aarch64.dylib"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 21628880,
       "digest": "sha256:2b7ac057570c7b83ea418ddb88e5b6f1767427c3bf341837cc47123fdc83e161",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-19T07:31:38Z",
       "updated_at": "2026-12-19T07:31:39Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/libkrunfw-linux-x86_64.so"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 24815104,
       "digest": "sha256:9ce453879c0daeacff3cd0462bb99f7bd2c38f8b325c5666a88d26d0beaf1260",
-      "download_count": 2,
+      "download_count": 5,
       "created_at": "2026-12-19T07:31:38Z",
       "updated_at": "2026-12-19T07:31:39Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/libkrunfw-windows-aarch64.dll"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 21654528,
       "digest": "sha256:3a9d045972633a3a4cccff1afa57bc6036c0febb0f20ceff4561bb06a5013435",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-19T07:31:38Z",
       "updated_at": "2026-12-19T07:31:39Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/libkrunfw-windows-x86_64.dll"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 14913,
       "digest": "sha256:30f8665a2d7406d25d832b88c16d6584d28c525c04aef520c7bd74a9beb15f92",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-19T07:31:41Z",
       "updated_at": "2026-12-19T07:31:42Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/manifest.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 36475359,
       "digest": "sha256:1956b5435c507b37953a03042d4ef9b82a9874a7016432a893552cd927f8a37f",
-      "download_count": 96,
+      "download_count": 168,
       "created_at": "2026-12-19T07:31:42Z",
       "updated_at": "2026-12-19T07:31:44Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-darwin-aarch64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 33236992,
       "digest": "sha256:fc4d8e99b43aa296b5ec57ee3257830021fa54405d0e9d906e3ba3498a602d4d",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-19T07:31:42Z",
       "updated_at": "2026-12-19T07:31:44Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-go-local-aarch64-pc-windows-msvc.dll"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 38288992,
       "digest": "sha256:32df073f60645ba4be28b10beac30b47b6ea2d1511d42064efc9a49cdf7ead6d",
-      "download_count": 46,
+      "download_count": 82,
       "created_at": "2026-12-19T07:31:46Z",
       "updated_at": "2026-12-19T07:31:48Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-linux-aarch64.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 35782138,
       "digest": "sha256:7a7b6914f58bc0806585b128ce99b26088b2572a42be87531ef4424281b42572",
-      "download_count": 588,
+      "download_count": 1198,
       "created_at": "2026-12-19T07:31:46Z",
       "updated_at": "2026-12-19T07:31:48Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-linux-x86_64.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 36577164,
       "digest": "sha256:e9c4cda3309e2250fc2104fb10284546d55e1df2565df484cc3371c52137450d",
-      "download_count": 24,
+      "download_count": 49,
       "created_at": "2026-12-19T07:31:47Z",
       "updated_at": "2026-12-19T07:31:49Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-aarch64.zip"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 33948944,
       "digest": "sha256:a8504e2559896920c86908d69eb03c5ebb853cd7ea66cee9dbbec083b595752e",
-      "download_count": 17,
+      "download_count": 29,
       "created_at": "2026-12-19T07:31:48Z",
       "updated_at": "2026-12-19T07:31:49Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-x86_64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 33945466,
       "digest": "sha256:a16f3ad6a822a856a26a56d9f061db26dbe66fdfa5b9418670af3d11c4a9d249",
-      "download_count": 59,
+      "download_count": 134,
       "created_at": "2026-12-19T07:31:48Z",
       "updated_at": "2026-12-19T07:31:50Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/microsandbox-windows-x86_64.zip"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 49154432,
       "digest": "sha256:5f2392c9ff838fb6df111d9c178592b5362c57eb29401ebdb0f04c6d58fed1ac",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-19T07:31:48Z",
       "updated_at": "2026-12-19T07:31:50Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-darwin-aarch64"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 66124984,
       "digest": "sha256:bb2eca72f33bd845c65c7f693d4e12a2e1c0bab3d6c931aef84af6173b15fc5e",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-12-19T07:31:49Z",
       "updated_at": "2026-12-19T07:31:51Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-linux-x86_64"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 49680896,
       "digest": "sha256:890a81e31998316a54376a9ad820422c71f19c236f01660af0eea4c3ac81184b",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-19T07:31:52Z",
       "updated_at": "2026-12-19T07:31:54Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-windows-aarch64.exe"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 59101696,
       "digest": "sha256:05f8fc16dcd0a680a87b9c18c8cd28ab97f63e4a42e9c97cd6b2ef63750e78ac",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-19T07:31:52Z",
       "updated_at": "2026-12-19T07:31:54Z",
       "browser_download_url": "https://github.com/superradcompany/microsandbox/releases/download/v0.8.7/msb-windows-x86_64.exe"
