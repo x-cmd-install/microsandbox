@@ -14,15 +14,15 @@ x install microsandbox
 
 ## Code insight
 
-Total: **748,515** lines of code across **2141** files in the top 5 languages.
+Total: **743,551** lines of code across **2122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 593,377 | 26,178 | 56,677 | 1381 |
-| Json | 39,095 | 0 | 0 | 100 |
-| Go | 37,724 | 5,822 | 3,914 | 198 |
-| Python | 37,307 | 1,204 | 5,059 | 260 |
-| TypeScript | 22,196 | 4,316 | 2,409 | 202 |
+| Rust | 586,748 | 25,993 | 55,940 | 1365 |
+| Go | 40,282 | 5,991 | 4,062 | 199 |
+| Json | 38,944 | 0 | 0 | 97 |
+| Python | 36,722 | 1,197 | 4,975 | 259 |
+| TypeScript | 22,064 | 4,295 | 2,386 | 202 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **748,515** lines of code across **2141** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.7` (2026-12-19)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2027-01-02
 - **Assets in release**: 43
 
 ## Popularity
 
-- **Stars**: 9,687 · **Forks**: 616 · **Open issues**: 579 · **Contributors**: 112
+- **Stars**: 9,698 · **Forks**: 616 · **Open issues**: 580 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 1604 · **Open PRs**: 146 · **Closed issues**: 424 · **Open issues**: 155 · **Commits**: 1779
+- **Releases**: 87 · **Merged PRs**: 1609 · **Open PRs**: 144 · **Closed issues**: 424 · **Open issues**: 156 · **Commits**: 1781
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 124 | 96 | 22 | 64 | 129 |
-| last60d | 2026-11-02 | 12 | 268 | 116 | 57 | 90 | 269 |
-| 90d | 2026-10-03 | 19 | 403 | 129 | 114 | 111 | 410 |
-| last180d | 2026-07-05 | 40 | 851 | 144 | 207 | 138 | 852 |
-| 360d | 2026-01-06 | 76 | 1377 | 146 | 338 | 152 | 1312 |
-| last720d | 2025-01-11 | 84 | 1527 | 146 | 414 | 155 | 1702 |
+| 30d | 2026-12-03 | 5 | 121 | 96 | 22 | 65 | 131 |
+| last60d | 2026-11-03 | 12 | 268 | 116 | 54 | 90 | 271 |
+| 90d | 2026-10-04 | 19 | 408 | 127 | 114 | 111 | 412 |
+| last180d | 2026-07-06 | 39 | 850 | 142 | 207 | 139 | 854 |
+| 360d | 2026-01-07 | 76 | 1382 | 144 | 337 | 153 | 1314 |
+| last720d | 2025-01-12 | 84 | 1531 | 144 | 414 | 156 | 1702 |
 
 ## Release assets
 
@@ -112,4 +112,4 @@ Install metadata for microsandbox lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:43:22Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:25:05Z._
